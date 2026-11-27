@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer machined spindle ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24 A30,30 0 1,1 53.99,24 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF38BDF8" />
+    <!-- Bar stock stepped cylinder profile (metallic gray) -->
+    <path
+        android:fillColor="#FF7B8FA6"
+        android:pathData="M29,44 L52,44 L52,48 L67,48 L67,60 L52,60 L52,64 L29,64 Z" />
+    <!-- Toolpath blue cutting vector -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M78,34 L67,44 L52,44 L48,38"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FF22C55E"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Active CNC carbide insert triangle (high-visibility orange) -->
+    <path
+        android:fillColor="#FFFF8A2B"
+        android:pathData="M65,45 L77,31 L81,43 Z" />
+    <!-- Centerline Z-axis accent -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,54 L84,54"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FF38BDF8" />
+</vector>
